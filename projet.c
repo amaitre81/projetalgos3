@@ -59,5 +59,25 @@ int count_lines(char *buffer){
 }
 char **split_lines(char *buffer){
     int lines = count_lines(buffer);
-    char 
+    char **tab = malloc((lines + 1) * sizeof(char *));
+    int i = 0;
+    int n = 0;
+    tab[n] = buffer;
+    while (buffer[i] != '\0'){
+        if (buffer[i] = '\n'){
+            buffer[i] = '\0'
+            n++;
+            tab[n] = &buffer[i+1];
+        }
+        i++
+    }
+    tab[n + 1] = NULL
+    return tab
+}
+int map_valide(char **tab){
+    int i = count_lines(tab[0]);
+    if ((count_lines -1) != i ){
+        write(1, "les lignes ne sont pas egales\n", 30);
+        exit(84);
+    }
 }

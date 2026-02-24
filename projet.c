@@ -2,6 +2,8 @@
 #include <unistd.h>
 #include <stdlib.h>
 
+import fonction.c
+
 int taille_fichier(const char *path){
     if (path == NULL){
         write(2, "ERREUR\n", 8);

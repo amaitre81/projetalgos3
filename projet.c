@@ -52,16 +52,7 @@ char *read_file(const char *filepath, int size){
     close(fd);
     return buffer;
 }
-int count_lines(char *buffer){
-    int count = 0;
-    int i = 0;
-    while (buffer[i] != '\0'){
-        if (buffer[i] == '\n'){
-            count++;
-        }
-        i++
-    }
-    return count;
+
 }
 char **split_lines(char *buffer){
     int lines = count_lines(buffer);
@@ -70,7 +61,7 @@ char **split_lines(char *buffer){
     int n = 0;
     tab[n] = buffer;
     while (buffer[i] != '\0'){
-        if (buffer[i] = '\n'){
+        if (buffer[i] == '\n'){
             buffer[i] = '\0'
             n++;
             tab[n] = &buffer[i+1];

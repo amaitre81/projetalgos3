@@ -1,3 +1,14 @@
+int count_lines(char *buffer){
+    int count = 0;
+    int i = 0;
+    while (buffer[i] != '\0'){
+        if (buffer[i] == '\n'){
+            count++;
+        }
+        i++
+    }
+    return count;
+
 int avoir_nbr(char *str)
 {
     int nb = 0;

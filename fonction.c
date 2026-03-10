@@ -5,12 +5,11 @@ int count_lines(char *buffer){
         if (buffer[i] == '\n'){
             count++;
         }
-        i++
+        i++;
     }
     return count;
-
-int avoir_nbr(char *str)
-{
+}
+int avoir_nbr(char *str){
     int nb = 0;
     int i = 0;
     while (str[i] != '\0') {
@@ -23,8 +22,7 @@ int avoir_nbr(char *str)
     return nb;
 }
 
-int my_strlen(char *str)
-{
+int my_strlen(char *str){
     int i = 0;
 
     while (str[i] != '\0') {

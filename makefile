@@ -1,4 +1,4 @@
-NAME = algo #nom de l'objet compilé
+NAME = setting_up #nom de l'objet compilé
 SRC = projet.c fonction.c	#nom des fichiers
 
 CFLAGS = -Wall -Wextra -Werror  #option de compilation
